@@ -32,7 +32,7 @@ I enjoy learning new technologies, developing projects, and improving my problem
 * HTML5
 * CSS3
 * JavaScript
-* React.js
+
 
 **Database**
 
@@ -65,9 +65,6 @@ A computer vision project using CNN-based techniques to estimate the number of p
 ## 🌱 Currently Learning
 
 * Advanced JavaScript
-* React.js
-* Node.js & Express.js
-* MongoDB
 * Git & GitHub
 * Full Stack Web Development
 
